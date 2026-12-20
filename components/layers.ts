@@ -1,5 +1,5 @@
 export function updateLayers(root: HTMLElement, p: number) {
-  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const clamp = (v: number) => Math.max(0, Math.min(1, v));
   const W = root.clientWidth, H = root.clientHeight;
   root.querySelectorAll<HTMLElement>("[data-from]").forEach((l) => {
     const a = Number(l.dataset.from), b = Number(l.dataset.to), rise = l.dataset.rise !== undefined;
